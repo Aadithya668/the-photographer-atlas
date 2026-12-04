@@ -1,4 +1,4 @@
 # LexForge
-- [x] Replace portfolio with dashboard, review form, results, and fictional source library.
-- [x] Implement source-backed demo analysis, rights-preserving solutions, simulated updates, and report download.
-- [x] Verify rules with eight passing tests and the full desktop/mobile flow, including 320px screens.
+- [x] Add Global Health Sync with fictional regional-sensitive-data and cross-border-audit sources and traceable conflict logic.
+- [x] Require two jurisdictions, align safety/status labels, and add demo entry points and a printable report view.
+- [x] Verify analysis rules and the complete desktop/mobile review, simulation, and report flows.
