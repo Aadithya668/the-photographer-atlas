@@ -14,6 +14,7 @@ export default {
     },
     extend: {
       colors: {
+        warning: { DEFAULT: "hsl(var(--warning))", foreground: "hsl(var(--warning-foreground))", soft: "hsl(var(--warning-soft))" },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -49,8 +50,8 @@ export default {
         },
       },
       fontFamily: {
-        display: ['Bebas Neue', 'sans-serif'],
-        body: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Manrope', 'sans-serif'],
+        body: ['Manrope', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         'hero': 'clamp(4rem, 15vw, 12rem)',
@@ -58,8 +59,8 @@ export default {
         'large': 'clamp(2rem, 5vw, 4rem)',
       },
       letterSpacing: {
-        'tight': '-0.02em',
-        'tighter': '-0.04em',
+        'tight': '0',
+        'tighter': '0',
       },
       lineHeight: {
         'none': '0.85',
